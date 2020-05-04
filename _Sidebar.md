@@ -1,4 +1,4 @@
-* [Dagbók]()
+* [Dagbók](https://github.com/d4nni/Lokaverkefni_VESM2/wiki)
 * [Kóði]()
 * [Tinkercad Circuit]()
 * [3D hönnun með íhlutum]()
