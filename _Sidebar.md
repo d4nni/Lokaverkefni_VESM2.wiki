@@ -1,0 +1,5 @@
+* [Dagbók]()
+* [Kóði]()
+* [Tinkercad Circuit]()
+* [3D hönnun með íhlutum]()
+* [3D hönnun án íhluta]()
