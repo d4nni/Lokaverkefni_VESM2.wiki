@@ -1,5 +1,5 @@
 * [Dagbók](https://github.com/d4nni/Lokaverkefni_VESM2/wiki)
-* [Kóði]()
+* [Kóði](https://github.com/d4nni/Lokaverkefni_VESM2/blob/master/Lokaverkefni_code.ino)
 * [Tinkercad Circuit]()
 * [3D hönnun með íhlutum]()
 * [3D hönnun án íhluta]()
